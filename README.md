@@ -19,8 +19,7 @@ A console-based Digital Forensics Tool developed in C++ for collecting, preservi
 
 | Name                | Student ID | Email                    |
 |---------------------|------------|--------------------------|
-| Faria Yasmin Jui    | 2404036    | 2404036@uftb.ac.bd      |
-| Atiqur Rahman       | 2404037    | 2404037@uftb.ac.bd      |
+
 
 ## Technology Stack
 
