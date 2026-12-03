@@ -16,10 +16,9 @@ A console-based Digital Forensics Tool developed in C++ for collecting, preservi
 - Report Generation (TXT)
 
 ## Team Members
-
 | Name                | Student ID | Email                    |
 |---------------------|------------|--------------------------|
-
+| Faria Yasmin Jui    | 2404036    | 2404036@uftb.ac.bd      |
 
 ## Technology Stack
 
